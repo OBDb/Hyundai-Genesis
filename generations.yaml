@@ -1,0 +1,17 @@
+references:
+  - "https://en.wikipedia.org/wiki/Hyundai_Genesis"
+  - "https://en.wikipedia.org/wiki/Hyundai_Genesis_Coupe"
+
+generations:
+  - name: "First Generation Sedan (BH)"
+    start_year: 2008
+    end_year: 2014
+    description: "Rear-wheel-drive executive sedan with Lambda V6 and Tau V8 engines."
+  - name: "Genesis Coupe (BK)"
+    start_year: 2009
+    end_year: 2016
+    description: "Rear-wheel-drive coupe with a 2.0 L turbocharged Theta four or a Lambda V6."
+  - name: "Second Generation Sedan (DH)"
+    start_year: 2015
+    end_year: 2016
+    description: "Executive sedan with Lambda V6 and Tau V8 engines and optional all-wheel drive, continued as the Genesis G80."
